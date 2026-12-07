@@ -4,14 +4,14 @@ public class RevisaoSintaxe {
 
     String name = "Jonathan";
     int age = 19;
-    int ramMemory = 16;
-    double estimatedPrice = 2500.00;
-    char OS = 'L';
-    boolean LinuxUser = true;
-    int newPrice = (int) estimatedPrice; //Casting
+    int rammemory = 16;
+    double estimatedprice = 2500.00;
+    char os = 'L';
+    boolean linuxuser = true;
+    int newprice = (int) estimatedprice; //Casting
 
     String report = "Developer name: " + name + " age: " + age +
-    " Setup price: " + estimatedPrice + " memory ram size: " + ramMemory + " OS is: " + OS + " is he use Linux? " + LinuxUser + " new price of computer: " + newPrice; 
+    " Setup price: " + estimatedprice + " memory ram size: " + rammemory + " OS is: " + os + " is he use Linux? " + linuxuser + " new price of computer: " + newprice; 
 
     System.out.println(report);
     
