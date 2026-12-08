@@ -1,4 +1,3 @@
-import java.time.format.SignStyle;
 import java.util.Scanner;
 public class RevisaoScanner {
     public static void main(String[] args){
@@ -45,5 +44,4 @@ public class RevisaoScanner {
      
         scanner.close();
     }
-
 }
