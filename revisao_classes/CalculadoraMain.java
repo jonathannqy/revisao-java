@@ -12,7 +12,7 @@ public class CalculadoraMain {
         calc.multiplicardoisnumeros(3, 5);
         //output: 15
         
-       float resultado = calc.divisaodoisnumeros(10f, 0f);
+       float resultado = calc.divisaodoisnumeros(10f, 3f);
        System.out.println("Valor da divisao: " + resultado);
        //output: 3.33
     }
