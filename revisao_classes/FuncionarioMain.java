@@ -5,18 +5,20 @@ public class FuncionarioMain {
         Funcionario func01 = new Funcionario();
         Funcionario func02 = new Funcionario();
 
-        func01.nome = "João";
-        func01.idade = 25;
-        func01.salario = new float[]{1234, 2553, 3515};
+        func01.setNome("João");
+        func01.setIdade(25);
+        func01.setSalario(new double[]{1200, 987.32, 2000});
 
-        func02.nome = "Guilherme";
-        func02.idade = 23;
-        func02.salario = new float[]{2000, 3000, 3300};
+        func02.setNome("Guilherme");
+        func02.setIdade(25);
+        func02.setSalario(new double[]{2000, 3000, 3300});
         
         func01.imprimir();
+        func01.getMedia();
         
         System.out.println("==================");
         
         func02.imprimir();
+        func02.getMedia();
     }
 }
