@@ -5,6 +5,15 @@ public class Pessoa {
     private String cpf;
     private EnderecoPessoa endereco;
 
+    public Pessoa(String nome){
+        this.nome = nome;
+    }
+
+    public Pessoa(String nome, String cpf){
+        this(nome);
+        this.cpf = cpf;
+    }
+
     
     public void imprimir(){
         System.out.println("Nome: " +getNome());
