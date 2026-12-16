@@ -2,6 +2,11 @@ package heranca;
 
 public class Funcionario extends Pessoa {
     private double salario;
+    
+    public void imprimir(){
+        super.imprimir();
+        System.out.println("Salario: " +getSalario());
+    }
 
    public double getSalario(){
     return this.salario;

@@ -7,9 +7,9 @@ public class Pessoa {
 
     
     public void imprimir(){
-        System.out.println(getNome());
-        System.out.println(getCpf());
-        System.out.println(endereco.getRua() + " | " + endereco.getCep());
+        System.out.println("Nome: " +getNome());
+        System.out.println("CPF: " +getCpf());
+        System.out.println("Rua: "  + endereco.getRua() + " | " + "CEP: " + endereco.getCep());
     }
     
     
