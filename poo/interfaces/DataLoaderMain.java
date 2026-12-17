@@ -1,6 +1,5 @@
 package poo.interfaces;
 
-import java.sql.DatabaseMetaData;
 
 public class DataLoaderMain {
     public static void main(String[] args) {
@@ -15,5 +14,9 @@ public class DataLoaderMain {
 
         database.CheckPermission();
         fileloader.CheckPermission();
+
+        DataBaseLoader.retrieveMaxDataSize();
+        DataLoader.retrieveMaxDataSize();
+
     }
 }

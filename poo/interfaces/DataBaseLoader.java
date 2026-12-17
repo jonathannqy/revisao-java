@@ -17,4 +17,8 @@ public class DataBaseLoader implements DataLoader, DataRemover{
     System.out.println("Checando permissoes no banco de dados");
    }
 
+   public static void retrieveMaxDataSize(){
+    System.out.println("Dentro da retrieveMaxDataSize na classe DataBaseLoader");
+ }
+
 }
