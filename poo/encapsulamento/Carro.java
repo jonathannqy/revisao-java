@@ -1,4 +1,4 @@
-package revisao_classes;
+package poo.encapsulamento;
 
 public class Carro {
     public String nome;
