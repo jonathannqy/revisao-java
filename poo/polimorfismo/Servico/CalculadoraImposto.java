@@ -1,4 +1,8 @@
-package poo.polimorfismo;
+package poo.polimorfismo.Servico;
+
+import poo.polimorfismo.Produto;
+import poo.polimorfismo.Televisao;
+import poo.polimorfismo.Tomate;
 
 public class CalculadoraImposto {
 
