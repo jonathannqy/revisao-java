@@ -2,7 +2,13 @@ package excecoes;
 
 public class excecoes{
     public static void main(String[] args) {
+        try{
+
+        }catch(IllegalArgumentException e){
+            System.out.println(e.getMessage());
+        }
         
+
         System.out.println(divisao(1, 0));
     }
 
