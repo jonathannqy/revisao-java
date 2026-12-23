@@ -6,8 +6,13 @@ import java.util.List;
 public class Lista {
     public static void main(String[] args) {
     List<String> nomes = new ArrayList<>();
+    List<String> nomes2 = new ArrayList<>();
     nomes.add("Jonathan");
     nomes.add("Souza");
+    nomes2.add("Lucas");
+    nomes2.add("Juan");
+
+    nomes.addAll(nomes2);
     
 
     for(String nome : nomes){
